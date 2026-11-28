@@ -5,7 +5,7 @@
 ## 📌 Project Overview
 Bikers Portal is a web-based application developed to provide a centralized digital platform for motorcycle enthusiasts. The platform aims to enhance the biking experience by offering motorcycle-related information, community interaction, and easy access to relevant biking resources through a user-friendly interface.
 
-## 🎯 Project Objectives
+## Project Objectives
 - Develop a dedicated digital platform for motorcycle enthusiasts.
 - Provide organized access to motorcycle-related information.
 - Encourage interaction among biking communities.
@@ -23,16 +23,16 @@ Bikers Portal is a web-based application developed to provide a centralized digi
 - Backend: Add your backend technology, if applicable.
 - Database: Add your database, if applicable.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 - Secure user authentication.
 - Community discussion forums.
 - Group ride scheduling and event management.
 - Advanced motorcycle search and comparison.
 - User profiles and personalized recommendations.
 
-## 👨‍💻 Developer
+##  Developer
 **T Abishek**  
 B.Tech Information Technology
 
-## 📄 License
+##  License
 This project is developed for educational and portfolio purposes.
